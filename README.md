@@ -95,7 +95,7 @@ The repository includes a batch file for launching the game directly.
 
 ## Project Purpose
 
-This project provided a fun and practical approach to learning Python along with some SQL. A lot of improvements can be made, most importantly correctly displaying leader board stats (currently the highest score is said to be the best, where it should instead be the lowest score since it grows with time therefore the faster you complete the game the lower the score the better the run) and not displaying failed runs on leader board (as you can die much quicker than you can beat the game therefore getting a lower score and cheating your way into the top 3). I wish to further improve my programming skills and explore the very important Computer Science theory I lack and neglected in my self taught journey.
+This project provided a fun and practical approach to learning Python along with some SQL. A lot of improvements can be made, most importantly correctly displaying leader board stats (currently the highest score is said to be the best, where it should instead be the lowest score since it grows with time therefore the faster you complete the game the lower the score the better the run) and not displaying failed runs on leader board (as you can die much quicker than you can beat the game therefore getting a lower score and cheating your way into the top 3). I wish to further improve my programming skills and explore the important Computer Science theory I lack, and neglected in my self taught journey, through a conversion Computer Science master's.
 
 ---
 
